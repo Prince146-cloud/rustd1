@@ -1212,12 +1212,12 @@ void showAbout(OverlayDialogManager dialogManager) {
         Text('Version: $version'),
         InkWell(
             onTap: () async {
-              const url = 'https://rustdesk.com/';
+              const url = 'https://ibrix-tech.pages.dev';
               await launchUrl(Uri.parse(url));
             },
             child: Padding(
               padding: EdgeInsets.symmetric(vertical: 8),
-              child: Text('rustdesk.com',
+              child: Text('ibrix-tech.pages.dev',
                   style: TextStyle(
                     decoration: TextDecoration.underline,
                   )),
