@@ -27,3 +27,4 @@ jobs:
     with:
       upload-artifact: true
       upload-tag: "ibrix-tech-latest"
+      windows-x64-only: true
