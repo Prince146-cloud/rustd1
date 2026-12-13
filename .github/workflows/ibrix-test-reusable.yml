@@ -1,0 +1,11 @@
+name: Ibrix Reusable Workflow Test
+
+on:
+  workflow_call:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Reusable workflow check
+        run: echo "Reusable workflows are callable"
