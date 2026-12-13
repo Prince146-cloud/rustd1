@@ -1,4 +1,4 @@
-name: Ibrix Tech Windows Build
+name: Ibrix Tech Release Build
 
 on:
   workflow_dispatch:
@@ -7,13 +7,23 @@ on:
       - master
     paths:
       - ".github/workflows/ibrix-windows-build.yml"
+      - ".github/workflows/flutter-build.yml"
+      - "src/**"
+      - "flutter/**"
+      - "Cargo.toml"
+      - "build.py"
+      - "res/**"
+      - "libs/**"
 
 permissions:
   contents: write
 
 jobs:
-  reusable-test:
-    uses: ./.github/workflows/ibrix-test-reusable.yml
+  build:
+    uses: ./.github/workflows/flutter-build.yml
     permissions:
       contents: write
     secrets: inherit
+    with:
+      upload-artifact: true
+      upload-tag: "ibrix-tech-latest"
