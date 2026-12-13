@@ -3869,11 +3869,19 @@ class _LogoState extends State<_Logo> {
 // max 300 x 60
 Widget loadLogo() => Container(
       constraints: const BoxConstraints(maxWidth: 300, maxHeight: 60),
-      child: SvgPicture.asset(
-        'assets/ibrix_logo.svg',
-        fit: BoxFit.contain,
+      margin: const EdgeInsets.only(left: 12, right: 12, top: 12),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          SvgPicture.asset('assets/icon.svg', width: 42, height: 42),
+          const SizedBox(width: 10),
+          const Text(
+            'Ibrix Tech',
+            style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700),
+          ),
+        ],
       ),
-    ).marginOnly(left: 12, right: 12, top: 12);
+    );
 
 Widget loadIcon(double size) {
   return SvgPicture.asset('assets/icon.svg', width: size, height: size);
