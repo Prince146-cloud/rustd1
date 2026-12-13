@@ -28,9 +28,9 @@
 
     <application
         android:name=".MainApplication"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@drawable/ibrix_app_icon"
         android:label="Ibrix Tech"
-        android:roundIcon="@mipmap/ic_launcher"
+        android:roundIcon="@drawable/ibrix_app_icon"
         android:supportsRtl="true">
 
         <receiver
