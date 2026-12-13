@@ -249,16 +249,16 @@ class MyTheme {
   MyTheme._();
 
   static const Color grayBg = Color(0xFFEFEFF2);
-  static const Color accent = Color(0xFF0071FF);
-  static const Color accent50 = Color(0x770071FF);
-  static const Color accent80 = Color(0xAA0071FF);
+  static const Color accent = Color(0xFF155EEF);
+  static const Color accent50 = Color(0x77155EEF);
+  static const Color accent80 = Color(0xAA155EEF);
   static const Color canvasColor = Color(0xFF212121);
   static const Color border = Color(0xFFCCCCCC);
   static const Color idColor = Color(0xFF00B6F0);
   static const Color darkGray = Color.fromARGB(255, 148, 148, 148);
   static const Color cmIdColor = Color(0xFF21790B);
   static const Color dark = Colors.black87;
-  static const Color button = Color(0xFF2C8CFF);
+  static const Color button = Color(0xFF246BEB);
   static const Color hoverBorder = Color(0xFF999999);
 
   // ListTile
@@ -3786,7 +3786,7 @@ Widget loadPowered(BuildContext context) {
     cursor: SystemMouseCursors.click,
     child: GestureDetector(
       onTap: () {
-        launchUrl(Uri.parse('https://rustdesk.com'));
+        launchUrl(Uri.parse('https://ibrix-tech.pages.dev'));
       },
       child: Opacity(
           opacity: 0.5,
@@ -3867,17 +3867,16 @@ class _LogoState extends State<_Logo> {
 }
 
 // max 300 x 60
-Widget loadLogo() => const _Logo();
+Widget loadLogo() => Container(
+      constraints: const BoxConstraints(maxWidth: 300, maxHeight: 60),
+      child: SvgPicture.asset(
+        'assets/ibrix_logo.svg',
+        fit: BoxFit.contain,
+      ),
+    ).marginOnly(left: 12, right: 12, top: 12);
 
 Widget loadIcon(double size) {
-  return Image.asset('assets/icon.png',
-      width: size,
-      height: size,
-      errorBuilder: (ctx, error, stackTrace) => SvgPicture.asset(
-            'assets/icon.svg',
-            width: size,
-            height: size,
-          ));
+  return SvgPicture.asset('assets/icon.svg', width: size, height: size);
 }
 
 var imcomingOnlyHomeSize = Size(280, 300);
