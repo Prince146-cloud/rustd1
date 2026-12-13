@@ -9,7 +9,7 @@
 </p>
 
 
-> **Ibrix Tech** is an independently maintained, branded derivative of the RustDesk open-source remote desktop project. Upstream attribution and the applicable GPL-3.0 license are retained.
+> **Ibrix Tech** is an independently maintained, branded derivative of the RustDesk open-source remote desktop project. Upstream attribution and the original project's applicable license notices are retained.
 
 > [!Caution]
 > **Misuse Disclaimer:** <br>
