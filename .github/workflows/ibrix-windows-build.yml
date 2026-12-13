@@ -9,11 +9,11 @@ on:
       - ".github/workflows/ibrix-windows-build.yml"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
-  smoke-test:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Confirm GitHub Actions runner is available
-        run: echo "Ibrix Tech build runner is ready"
+  reusable-test:
+    uses: ./.github/workflows/ibrix-test-reusable.yml
+    permissions:
+      contents: write
+    secrets: inherit
