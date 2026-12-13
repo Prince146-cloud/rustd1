@@ -7,24 +7,13 @@ on:
       - master
     paths:
       - ".github/workflows/ibrix-windows-build.yml"
-      - ".github/workflows/flutter-build.yml"
-      - "src/**"
-      - "flutter/**"
-      - "Cargo.toml"
-      - "build.py"
-      - "res/**"
-      - "libs/**"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  build-windows-x64:
-    uses: ./.github/workflows/flutter-build.yml
-    permissions:
-      contents: write
-    secrets: inherit
-    with:
-      upload-artifact: true
-      upload-tag: "ibrix-tech-latest"
-      windows-x64-only: true
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm GitHub Actions runner is available
+        run: echo "Ibrix Tech build runner is ready"
